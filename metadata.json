@@ -1,0 +1,8 @@
+{
+  "name": "MindCare",
+  "description": "College student emotional well-being monitor, daily mood tracker, AI wellness companion, and SDG 3 mindfulness resource center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
