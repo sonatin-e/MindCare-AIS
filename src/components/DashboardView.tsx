@@ -66,7 +66,7 @@ export default function DashboardView({
         <div className="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-6">
           <div className="space-y-3">
             <p className="text-xs font-medium text-[#4B5E53]">
-              UN SDG 3 · Good Health &amp; Well-Being · Student Support Workspace
+              UN SDG 3 · Good Health &amp; Well-Being · Cebu, Philippines
             </p>
             <h2 className="text-2xl sm:text-3xl font-semibold tracking-tight text-[#15221B] text-balance">
               {getGreeting()}. Check in with how your week is feeling.

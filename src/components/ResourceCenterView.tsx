@@ -63,15 +63,15 @@ const WELLNESS_GUIDES: WellnessGuide[] = [
   },
   {
     id: 'campus-care',
-    title: 'How to Connect With Campus Counseling & Professional Support',
+    title: 'How to Connect With Campus Guidance & Professional Care in Cebu',
     category: 'Seeking Care',
     readTime: '3 min read',
     summary:
-      'Most colleges offer confidential short-term counseling, peer support groups, and academic accommodation offices.',
+      'Under the Philippine Mental Health Act (RA 11036), schools and universities maintain student guidance and wellness support alongside public and community clinics across Cebu.',
     keyTakeaways: [
-      'Search your university student health portal for "Counseling & Psychological Services (CAPS)" or student wellness center.',
-      'Many campuses offer free drop-in "Let’s Talk" consultations for students unsure whether they need ongoing therapy.',
-      'If campus waitlists are long, ask for off-campus referral coordinators or sliding-scale community clinics.',
+      'Visit or email your university Guidance and Counseling Office (or Student Wellness Center) for confidential academic and emotional check-ins.',
+      'For public psychiatric and psychological care in Cebu City, Vicente Sotto Memorial Medical Center (VSMMC) Behavioral Sciences provides outpatient consultations.',
+      'Reach out to 24/7 free hotlines like Tawag Paglaum – Centro Bisaya (Cebu) or NCMH (1553) anytime you need someone to talk to after hours.',
     ],
   },
 ];
@@ -100,7 +100,7 @@ export default function ResourceCenterView() {
       <section className="grid grid-cols-1 lg:grid-cols-12 bg-white border border-[#DDE6DF] rounded-2xl overflow-hidden">
         <div className="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-center gap-3">
           <p className="text-xs font-medium text-[#4B5E53]">
-            Resource Center · SDG Target 3.4 Mental Health &amp; Well-Being
+            Resource Center · Cebu, Philippines · SDG Target 3.4 Mental Health &amp; Well-Being
           </p>
           <h2 className="text-2xl font-semibold text-[#15221B] text-balance">
             Evidence-informed student guides and trusted support pathways.
@@ -150,38 +150,41 @@ export default function ResourceCenterView() {
           <div className="p-4 rounded-xl bg-[#FEF2F2] border border-[#FECACA] space-y-1.5">
             <div className="flex items-center gap-2 text-sm font-semibold text-[#991B1B]">
               <PhoneCall className="w-4 h-4 shrink-0" aria-hidden="true" />
-              <span>988 Suicide &amp; Crisis Lifeline</span>
+              <span>Tawag Paglaum – Centro Bisaya (Cebu)</span>
             </div>
             <p className="text-xs text-[#7F1D1D] leading-relaxed">
-              Call or text <strong className="font-mono-tabular">988</strong> (US &amp; Canada),
-              24/7, free, and confidential.
+              24/7 Cebu &amp; Central Visayas crisis line (DOH-7 / VSMMC). Call{' '}
+              <strong className="font-mono-tabular">0966-467-9626</strong>,{' '}
+              <strong className="font-mono-tabular">0939-936-5433</strong>, or{' '}
+              <strong className="font-mono-tabular">0927-654-1629</strong>.
             </p>
           </div>
 
           <div className="p-4 rounded-xl bg-[#F7F9F7] border border-[#DDE6DF] space-y-1.5">
-            <p className="text-sm font-semibold text-[#15221B]">Crisis Text Line</p>
+            <p className="text-sm font-semibold text-[#15221B]">NCMH Crisis Hotline (Philippines)</p>
             <p className="text-xs text-[#4B5E53] leading-relaxed">
-              Text <strong className="font-mono-tabular text-[#15221B]">HOME</strong> to{' '}
-              <strong className="font-mono-tabular text-[#15221B]">741741</strong> (US/Canada) or{' '}
-              <strong className="font-mono-tabular text-[#15221B]">85258</strong> (UK Shout) to
-              connect with a trained crisis counselor.
+              24/7 nationwide support: Landline{' '}
+              <strong className="font-mono-tabular text-[#15221B]">1553</strong>, Smart/TNT{' '}
+              <strong className="font-mono-tabular text-[#15221B]">0919-057-1553</strong>, or
+              Globe/TM{' '}
+              <strong className="font-mono-tabular text-[#15221B]">0917-899-8727</strong>.
             </p>
           </div>
 
           <div className="p-4 rounded-xl bg-[#F7F9F7] border border-[#DDE6DF] space-y-1.5">
             <p className="text-sm font-semibold text-[#15221B]">
-              Campus &amp; International Help
+              911 Emergency &amp; Cebu Local Care
             </p>
             <p className="text-xs text-[#4B5E53] leading-relaxed">
-              Contact local emergency services (<strong className="font-mono-tabular">911</strong>),
-              campus security, or search international helplines at{' '}
+              Dial <strong className="font-mono-tabular">911</strong> for immediate emergency
+              response, contact your campus guidance office, or visit{' '}
               <a
-                href="https://findahelpline.com/"
+                href="https://findahelpline.com/countries/ph"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 font-medium text-[#246A4B] underline hover:text-[#1C543B]"
               >
-                findahelpline.com
+                findahelpline.com/ph
                 <ExternalLink className="w-3 h-3" aria-hidden="true" />
               </a>
               .

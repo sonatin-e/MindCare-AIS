@@ -71,8 +71,6 @@ Copy `.env.example` to `.env` when running outside AI Studio:
    - Click **Save**.
 4. Wait ~1 minute and open `https://<your-username>.github.io/<your-repo-name>/` to view the live site.
 
-*(Alternatively, if you prefer **Source: GitHub Actions**, `.github/workflows/deploy-pages.yml` is also included.)*
-
 > **Important Note for GitHub Pages:** GitHub Pages only serves static HTML/CSS/JS—it cannot run the Node.js/Express server (`server.ts`) or keep `GEMINI_API_KEY` secret. On GitHub Pages alone, Dashboard, Mood Tracker (using browser `localStorage`), Mindfulness, and Resource Center all work automatically. To enable the **AI Wellness Companion** on a GitHub Pages site, deploy `server.ts` to a Node.js host (such as Render, Railway, or Cloud Run) with `GEMINI_API_KEY` set, and rebuild with `VITE_API_BASE_URL` pointing to your backend URL.
 
 ## Extending with Firebase Authentication & Firestore

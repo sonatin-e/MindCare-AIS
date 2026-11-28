@@ -124,7 +124,9 @@ export default function App() {
         </div>
 
         <div className="p-6 border-t border-[#DDE6DF] space-y-2">
-          <p className="text-xs font-semibold text-[#15221B]">SDG 3 · Student Well-Being</p>
+          <p className="text-xs font-semibold text-[#15221B]">
+            SDG 3 · Cebu, Philippines
+          </p>
           <p className="text-[11px] leading-relaxed text-[#687B70]">
             Supportive self-tracking and educational guidance only. Not a substitute for licensed
             medical or mental health care.

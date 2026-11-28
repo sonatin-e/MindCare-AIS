@@ -248,20 +248,22 @@ export default function AiChatbotView({ summary, onNavigate }: AiChatbotViewProp
                       If you are feeling unsafe or thinking about harming yourself, please reach
                       out to someone right now. You do not have to carry this alone.
                     </p>
-                    <div className="flex flex-wrap gap-3 pt-1 text-xs font-medium">
+                    <div className="flex flex-wrap gap-x-3 gap-y-1 pt-1 text-xs font-medium">
                       <span className="inline-flex items-center gap-1.5 text-[#991B1B]">
                         <PhoneCall className="w-3.5 h-3.5" aria-hidden="true" />
-                        Call or text 988 (US &amp; Canada Lifeline)
+                        Tawag Paglaum Cebu (24/7): 0966-467-9626 / 0939-936-5433
                       </span>
                       <span>·</span>
-                      <span>Text HOME to 741741 (Crisis Text Line)</span>
+                      <span>NCMH Crisis Hotline: 1553 / 0919-057-1553 / 0917-899-8727</span>
+                      <span>·</span>
+                      <span>Emergency: 911</span>
                       <span>·</span>
                       <button
                         type="button"
                         onClick={() => onNavigate('resources')}
                         className="underline hover:text-[#15221B] cursor-pointer"
                       >
-                        Open Emergency Resources
+                        Open Cebu &amp; PH Resources
                       </button>
                     </div>
                   </div>
